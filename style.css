@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffeef5;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #c94f7c;
+}
+
+#malla {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.curso {
+    background-color: #ffd6e8;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.curso:hover {
+    background-color: #ffb3d1;
+}
+
+.curso.aprobado {
+    text-decoration: line-through;
+    background-color: #f5c0d1;
+    opacity: 0.6;
+    cursor: default;
+}
+
+.curso.bloqueado {
+    background-color: #fbe0ea;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
